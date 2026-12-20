@@ -1,0 +1,65 @@
+# Revisión a ojo de la muestra (auditoria/muestra.py, semilla fija) sobre World Imagery de Esri, 20-dic-2026.
+# real: hay una cubierta que la capa oficial no tiene · astilla: un pedazo de un edificio que la capa oficial sí tiene,
+# partido distinto (no es un faltante) · no: no es un edificio (árboles, pasto, parqueadero, calle) · dudoso: no se distingue.
+# La imagen no es de la misma fecha que la capa oficial ni que la huella.
+clave,veredicto,nota
+centro-historico-00,real,
+centro-historico-01,real,
+centro-historico-02,dudoso,"objeto pequeño sobre una terraza"
+centro-historico-03,real,
+centro-historico-04,dudoso,"patio con vegetación"
+centro-historico-05,real,
+centro-historico-06,real,
+centro-historico-07,astilla,
+centro-historico-08,real,
+centro-historico-09,real,
+torres-00,astilla,
+torres-01,no,"árboles"
+torres-02,no,"cancha de pasto"
+torres-03,astilla,
+torres-04,no,"prado de un parque"
+torres-05,no,"andén y calzada"
+torres-06,no,"parqueadero"
+torres-07,no,"calzada con un carro"
+torres-08,no,"árboles"
+torres-09,no,"parqueadero"
+popular-consolidado-00,real,
+popular-consolidado-01,astilla,
+popular-consolidado-02,astilla,
+popular-consolidado-03,astilla,
+popular-consolidado-04,astilla,
+popular-consolidado-05,astilla,
+popular-consolidado-06,dudoso,
+popular-consolidado-07,astilla,
+popular-consolidado-08,astilla,
+popular-consolidado-09,real,"casa en un lote sin construcción oficial"
+ladera-00,astilla,
+ladera-01,real,"casa al borde del talud"
+ladera-02,real,
+ladera-03,real,"casas del asentamiento sin construcción oficial"
+ladera-04,no,"terreno sin cubierta"
+ladera-05,real,"casas del asentamiento"
+ladera-06,dudoso,
+ladera-07,no,"vegetación"
+ladera-08,dudoso,"cubierta o cancha, no se distingue"
+ladera-09,real,"casas del asentamiento"
+industrial-00,no,"parqueadero"
+industrial-01,real,
+industrial-02,astilla,
+industrial-03,dudoso,
+industrial-04,real,
+industrial-05,dudoso,
+industrial-06,real,"nave industrial sin construcción oficial"
+industrial-07,no,"parqueadero"
+industrial-08,real,
+industrial-09,dudoso,
+conjuntos-00,astilla,
+conjuntos-01,astilla,
+conjuntos-02,astilla,
+conjuntos-03,astilla,
+conjuntos-04,astilla,
+conjuntos-05,astilla,
+conjuntos-06,real,
+conjuntos-07,astilla,
+conjuntos-08,astilla,
+conjuntos-09,astilla,

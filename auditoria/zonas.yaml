@@ -1,0 +1,34 @@
+# Seis ventanas de 600 m x 600 m en Bogotá, una por tipo de tejido urbano.
+# centro: lon, lat (WGS84). El lado se mide en EPSG:9377 (MAGNA-SIRGAS Origen Nacional).
+lado_m: 600
+overture: "2026-12-16.0"
+oficial:
+  nombre: "UAECD, capa Construcción (base catastral de Bogotá)"
+  url: "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0"
+  url_lotes: "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0"
+  licencia: "CC BY 4.0 (Resolución UAECD 2372 de 2019)"
+zonas:
+  centro-historico:
+    nombre: "La Candelaria"
+    tejido: "Centro histórico: casas coloniales pegadas, patios interiores"
+    centro: [-74.0735, 4.5965]
+  torres:
+    nombre: "El Chicó"
+    tejido: "Torres de vivienda y oficinas, estrato alto"
+    centro: [-74.0490, 4.6770]
+  popular-consolidado:
+    nombre: "Patio Bonito"
+    tejido: "Barrio popular consolidado: lotes angostos de 3 a 5 pisos"
+    centro: [-74.1650, 4.6380]
+  ladera:
+    nombre: "Ciudad Bolívar"
+    tejido: "Borde de ladera: barrio legalizado contra asentamiento reciente, con una quebrada en medio"
+    centro: [-74.1570, 4.5510]
+  industrial:
+    nombre: "Puente Aranda"
+    tejido: "Bodegas y naves industriales de cubierta grande"
+    centro: [-74.1130, 4.6280]
+  conjuntos:
+    nombre: "Suba"
+    tejido: "Conjuntos de vivienda en serie y casas de los años 80 y 90"
+    centro: [-74.0980, 4.7420]

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Las huellas de edificios abiertas contra el catastro de Bogotá · GeoAI LATAM</title>
+<meta name="description" content="Overture Maps reúne más de 2.500 millones de huellas de edificios, parte de ellas trazadas por modelos. Aquí se miden contra la capa oficial de construcción de la UAECD en seis barrios de Bogotá.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=EB+Garamond:ital@1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="cab">
+  <p class="kicker" id="kicker"></p>
+  <h1>Lo que el mapa abierto de edificios ve y el catastro no</h1>
+  <p class="lede">Overture Maps junta huellas de edificios de OpenStreetMap, de Esri y de las que trazan los modelos de Google y Microsoft. Antes de extraer otra vez con IA, vale la pena medir las que ya existen. Aquí se comparan, barrio por barrio, con la capa oficial de construcción del catastro de <span class="geo">Bogotá</span>.</p>
+</header>
+
+<section class="cifras" id="cifras" aria-label="Cifras de la auditoría"></section>
+
+<main class="visor">
+  <div class="controles">
+    <div>
+      <p class="kicker" style="margin-bottom:6px">Zona de 600 × 600 m</p>
+      <div class="zonas" id="zonas"></div>
+    </div>
+    <p class="que" id="que"></p>
+    <label>Colorear Overture por <select id="modo"><option value="estado">si el catastro la respalda</option><option value="fuente">fuente</option></select></label>
+    <ul class="clv" id="clv"></ul>
+    <label class="check capa"><input type="checkbox" id="ofi" checked> <span class="muestra" style="border-color:#ffd400"></span> Construcción oficial (UAECD)</label>
+    <p class="kicker">La línea blanca discontinua es el borde de la zona medida.</p>
+    <table class="cuentas" id="cuentas"></table>
+  </div>
+  <div class="mapas"><div id="mapa" class="mapa" role="region" aria-label="Mapa de la zona"></div></div>
+</main>
+
+<section class="bloque">
+  <h2>Lo que se aprende</h2>
+  <div class="hallazgos" id="hallazgos"></div>
+</section>
+
+<section class="bloque metodo">
+  <h2>Cómo se midió</h2>
+  <ol>
+    <li><b>Las dos capas.</b> La oficial es la capa Construcción de la base catastral de la UAECD (servicio público, licencia CC BY 4.0), con la capa Lote para saber si una huella cae en un predio. La abierta es el tema <i>buildings</i> de Overture Maps (release <span class="kicker" id="release"></span>), con la fuente de cada huella.</li>
+    <li><b>Área.</b> Exhaustividad: qué parte del área construida oficial cubre Overture. Exactitud: qué parte del área de Overture cae sobre construcción oficial.</li>
+    <li><b>Objetos.</b> El catastro parte un edificio en unidades por lote; por eso se disuelve por lote y se da por encontrado si Overture cubre al menos la mitad. Una huella de Overture queda sin respaldo si menos de la mitad cae sobre construcción oficial.</li>
+    <li><b>Mirar.</b> Sin respaldo no quiere decir error. Se sacaron 10 huellas sin respaldo al azar por zona (semilla fija) y se miraron una por una sobre la imagen: edificio real que la capa oficial no tiene, astilla de un edificio que sí tiene, algo que no es un edificio, o no se distingue.</li>
+  </ol>
+  <p>La imagen de fondo y la capa oficial no son de la misma fecha que las huellas: una casa construida después de la actualización del catastro sale como «sin respaldo» y es real. La revisión a ojo es de 60 huellas: sirve para saber qué hay detrás de la cifra, no para dar un porcentaje con decimales.</p>
+  <h2 style="margin-top:22px">Por zona</h2>
+  <div style="overflow-x:auto"><table class="tabla" id="tabla"></table></div>
+</section>
+<footer class="pie">Un proyecto de <a href="https://geoailatam.terrnova.com">GeoAI LATAM</a> · código Apache-2.0 · construcción y lotes © UAECD, CC BY 4.0 · huellas © Overture Maps Foundation (ODbL) · fondo Esri World Imagery</footer>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

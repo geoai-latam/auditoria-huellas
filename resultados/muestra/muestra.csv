@@ -1,0 +1,61 @@
+clave,zona,id,fuente,estado,area_m2
+centro-historico-00,centro-historico,7c1da88a-a47e-46fd-987d-7aefea869181,OpenStreetMap,"sin respaldo, en lote",105.7
+centro-historico-01,centro-historico,6d3e585c-7b75-4b1f-a5d6-2a5309e41ead,Google,"sin respaldo, en lote",65.8
+centro-historico-02,centro-historico,61c78201-1154-4b31-a2b7-1f9710814ee0,Google,"sin respaldo, en lote",18.7
+centro-historico-03,centro-historico,c953d8ac-24fd-4d59-ad65-3337db49cf1a,Google,"sin respaldo, en lote",22.6
+centro-historico-04,centro-historico,5d0c3f6c-45c3-4e91-9dcd-7d28748ec857,OpenStreetMap,"sin respaldo, en lote",15.4
+centro-historico-05,centro-historico,c2ffc680-1f6e-4982-bb65-49594165133e,Google,"sin respaldo, en lote",31.6
+centro-historico-06,centro-historico,b0a389ac-aa69-4486-bff7-e3c96e89c9b8,OpenStreetMap,"sin respaldo, en lote",19.0
+centro-historico-07,centro-historico,52e90af1-2009-40c1-a22d-43651a2f0ebd,OpenStreetMap,"sin respaldo, en lote",23.8
+centro-historico-08,centro-historico,c0659d94-bc87-4b6b-942f-44350f173665,OpenStreetMap,"sin respaldo, en lote",237.0
+centro-historico-09,centro-historico,ec419045-0bb3-4263-bb54-0ddfe27f3333,OpenStreetMap,"sin respaldo, en lote",40.7
+torres-00,torres,85dd0349-e14f-4b80-ac12-7e871efb5448,OpenStreetMap,"sin respaldo, en lote",26.8
+torres-01,torres,2aa4b941-3805-4a3d-855e-a77e0dd408ff,Google,"sin respaldo, en lote",45.9
+torres-02,torres,b27c5d68-0db5-45b0-807b-a445608c9dd7,Google,"sin respaldo, en lote",571.2
+torres-03,torres,a4bce7dc-851e-43f1-8894-b47a722bb069,OpenStreetMap,"sin respaldo, en lote",3.6
+torres-04,torres,fa5f38a5-3393-4f37-845e-a324daddc4dc,Google,"sin respaldo, en lote",12.9
+torres-05,torres,6e0b9607-a4e4-43d7-a6b1-2032cde444e6,Google,"sin respaldo, en lote",24.4
+torres-06,torres,8078d14b-3220-49af-b45e-885feb61b02e,Google,"sin respaldo, en lote",42.0
+torres-07,torres,3be53eac-9a30-492b-bf17-debf0fe88252,Google,"sin respaldo, en lote",26.7
+torres-08,torres,22c5a9c0-684f-4004-a829-bc9a5ede5a68,Google,"sin respaldo, en lote",24.0
+torres-09,torres,107d932b-c6d5-49bc-94f2-3ea2ca4100eb,Google,"sin respaldo, en lote",24.6
+popular-consolidado-00,popular-consolidado,434c6ffd-92de-441d-987c-bfee3e359fbd,Esri,"sin respaldo, fuera de lote",89.8
+popular-consolidado-01,popular-consolidado,670ca2ad-1bb5-412b-b315-61f6a822cf05,Esri,"sin respaldo, en lote",4.2
+popular-consolidado-02,popular-consolidado,3eecd823-b57b-4c4f-a5fb-0e79d308b754,Esri,"sin respaldo, fuera de lote",13.0
+popular-consolidado-03,popular-consolidado,b817c15e-72fc-45dc-a063-e53d895a4bae,Esri,"sin respaldo, fuera de lote",9.5
+popular-consolidado-04,popular-consolidado,4501a8f4-db42-46f3-bbd1-6b3bc1e0045c,Esri,"sin respaldo, en lote",3.3
+popular-consolidado-05,popular-consolidado,aecb7252-7b04-4019-830a-2df5ef2814fa,Esri,"sin respaldo, en lote",3.6
+popular-consolidado-06,popular-consolidado,90a288e1-1d6d-4cc2-9042-c84d2097762d,Esri,"sin respaldo, fuera de lote",36.0
+popular-consolidado-07,popular-consolidado,edcb0f3c-e22e-4f2f-a025-8866c1058fe4,Esri,"sin respaldo, fuera de lote",7.5
+popular-consolidado-08,popular-consolidado,231e4d33-3aaf-47a5-8415-f1547461337d,Esri,"sin respaldo, en lote",11.7
+popular-consolidado-09,popular-consolidado,6e7365e3-a73f-4cbb-946e-721ecd72c06a,Google,"sin respaldo, en lote",62.0
+ladera-00,ladera,8de85e3b-85ed-4384-973e-8f786110ee6c,OpenStreetMap,"sin respaldo, en lote",12.2
+ladera-01,ladera,7c19b213-536b-468e-a0c0-cd1972e4f8b6,Microsoft,"sin respaldo, fuera de lote",107.8
+ladera-02,ladera,d4d7dc2c-dfd8-486a-8e18-5df733768555,OpenStreetMap,"sin respaldo, en lote",49.4
+ladera-03,ladera,a1a8e660-6ba9-4cf7-b52a-3435a891ac8b,Google,"sin respaldo, en lote",46.5
+ladera-04,ladera,a95c3442-eb92-48e8-b55e-57924ab9ab52,OpenStreetMap,"sin respaldo, en lote",23.9
+ladera-05,ladera,1054f559-578b-452e-bfb6-89a7290bb3f8,Google,"sin respaldo, en lote",82.3
+ladera-06,ladera,6f9de165-c46d-46d3-aa15-ec02ae5454f9,OpenStreetMap,"sin respaldo, en lote",98.7
+ladera-07,ladera,d4745222-dcba-4d5d-bda4-4ef1c1950541,OpenStreetMap,"sin respaldo, en lote",104.2
+ladera-08,ladera,fc1b8f2d-fad7-4ba5-872e-38317b1ec647,Google,"sin respaldo, en lote",39.0
+ladera-09,ladera,8d48b5f1-d891-437e-8f9d-46aba4d3b27f,Google,"sin respaldo, en lote",25.4
+industrial-00,industrial,87eb2568-2853-43bf-a5bb-af06a2e36d30,Google,"sin respaldo, fuera de lote",123.1
+industrial-01,industrial,b709d2f9-26de-4791-a1ca-0b7d778b9c16,Microsoft,"sin respaldo, en lote",177.0
+industrial-02,industrial,441fbd6a-1c51-48aa-8cda-601c80587599,Esri,"sin respaldo, en lote",33.1
+industrial-03,industrial,f5348a8d-3ee0-48cf-99cf-10f4e645d8f1,OpenStreetMap,"sin respaldo, en lote",750.9
+industrial-04,industrial,3c173f0a-b9ce-4c18-ad30-907f64030e72,Esri,"sin respaldo, en lote",63.3
+industrial-05,industrial,fa48a429-d109-48f7-b56b-4f5980a476f0,Microsoft,"sin respaldo, en lote",82.1
+industrial-06,industrial,f3abbd06-3734-42f2-bf80-2a9323ec7afd,Esri,"sin respaldo, en lote",1112.0
+industrial-07,industrial,08f11a86-d11f-4729-b0d8-f4c4c2d5a5ad,Google,"sin respaldo, en lote",79.8
+industrial-08,industrial,11a3b33a-6305-46f0-a525-dc813852534b,Google,"sin respaldo, en lote",97.8
+industrial-09,industrial,40f1ebfc-89d7-49de-9a7b-519569052fe2,Google,"sin respaldo, en lote",19.8
+conjuntos-00,conjuntos,c507b034-d59a-4e5e-800b-43877003aeaf,Esri,"sin respaldo, en lote",5.5
+conjuntos-01,conjuntos,a4c3b361-15ec-4c26-9702-ff20d6bfb127,Esri,"sin respaldo, en lote",1.3
+conjuntos-02,conjuntos,10477ca0-c1f5-4247-a41f-08abff0ab3d2,Esri,"sin respaldo, fuera de lote",2.6
+conjuntos-03,conjuntos,8bdb0739-218d-44f4-9b57-0095a7bd1e9a,Esri,"sin respaldo, en lote",6.2
+conjuntos-04,conjuntos,34c975a1-8664-408b-8637-08525c596fd6,Esri,"sin respaldo, en lote",34.5
+conjuntos-05,conjuntos,b9153939-29e0-4a68-802b-c15291e4f0a2,Esri,"sin respaldo, en lote",1.9
+conjuntos-06,conjuntos,343b0f79-1726-47c3-a84a-91e5700eaad1,Esri,"sin respaldo, en lote",256.8
+conjuntos-07,conjuntos,514514c0-e8ff-4499-88ea-9b5e218d30c4,Esri,"sin respaldo, en lote",4.3
+conjuntos-08,conjuntos,b64a3059-8f1a-4011-9710-2926093ae569,Esri,"sin respaldo, en lote",1.8
+conjuntos-09,conjuntos,28617cf6-e1d3-4557-a678-8bdf07841ccf,Esri,"sin respaldo, fuera de lote",18.4

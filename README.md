@@ -22,18 +22,20 @@ zonas de 600 × 600 m, una por tipo de tejido urbano, y mira a ojo lo que no coi
 sobre construcción oficial. *Encontradas*: construcciones oficiales, disueltas por lote, con al menos la mitad cubierta.
 *Sin respaldo*: huellas de Overture con menos de la mitad sobre construcción oficial.
 
-1. **Lo que le falta a Overture es poco, y es lo pequeño.** Encuentra el 92 % o más de las construcciones oficiales en
-   todas las zonas. En El Chicó se le escapan las de menos de 50 m² (encuentra el 56 %): porterías, garajes, cubiertas
-   bajas entre torres.
-2. **«Sin respaldo» casi nunca es un error.** De 60 huellas sin respaldo oficial (10 al azar por zona, semilla fija,
+1. **Lo que le falta a Overture es poco.** Encuentra el 92 % o más de las construcciones oficiales en todas las zonas.
+   En El Chicó se le escapa lo pequeño: de las 16 de menos de 50 m² encuentra 9. En las otras cinco zonas encuentra
+   entre el 91 % y casi el 100 % de lo pequeño.
+2. **«Sin respaldo» suele ser un edificio que existe.** De 60 huellas sin respaldo oficial (10 al azar por zona, semilla fija,
    `resultados/revision_visual.csv`), 19 son cubiertas reales que la capa oficial no tiene, 21 son el mismo edificio
-   partido de otra manera y solo 12 no son edificios. La exactitud por área subestima a Overture: mide también lo que
+   partido de otra manera 12 no son edificios y en 8 la imagen no deja distinguir. La exactitud por área subestima a Overture: mide también lo que
    le falta al catastro.
 3. **El catastro va detrás en el borde de la ciudad.** En el borde de Ciudad Bolívar el catastro tiene los lotes del
-   asentamiento reciente pero ninguna construcción; las huellas de Google y Microsoft trazan esas casas.
-4. **Google se equivoca donde hay árboles.** Sus huellas rellenan donde no hay otra fuente: en El Chicó, 8 de 10
-   revisadas eran copas de árbol, pasto o carros. En Patio Bonito y Suba casi todo viene de Esri, que parte cada techo
-   en pedazos: por eso la exactitud por área baja al 61 % y al 70 % sin que falte nada.
+   asentamiento reciente pero casi ninguna construcción; las huellas de Google y Microsoft trazan esas casas.
+4. **Google se equivoca en lo abierto.** Sus huellas rellenan donde no hay otra fuente: en El Chicó, 8 de 10 revisadas
+   no eran edificios (dos árboles, dos parqueaderos, dos calzadas, una cancha y un prado). En Patio Bonito y Suba casi
+   todo viene de Esri, que parte cada techo en pedazos, y Overture cubre entre un 40 % y un 60 % más de área que la capa
+   oficial: por eso la exactitud por área baja al 61 % y al 70 %. Cuánto de ese sobrante es techo real, la muestra no
+   alcanza a decirlo.
 5. **No hay corrimiento sistemático.** El desplazamiento que mejor alinea Overture con la capa oficial es 0 m en las
    seis zonas (rejilla de 0,25 m, ventana de ±5 m); OpenStreetMap solo, hasta 2 m en Puente Aranda.
 

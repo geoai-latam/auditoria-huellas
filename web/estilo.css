@@ -71,3 +71,11 @@ legend{font-size:13px;font-weight:500;padding:0;margin-bottom:4px}
 .clv .n{margin-left:auto;font-family:"JetBrains Mono",monospace;font-size:12.5px;font-variant-numeric:tabular-nums}
 .tabla td:first-child,.tabla td:last-child{font-family:"DM Sans",system-ui,sans-serif;font-size:14px}
 .tabla td small{color:var(--ink70);font-size:12.5px}
+
+/* enlace al mapa bajo la entrada: en el celular el visor queda dos pantallas abajo */
+.ir-mapa{margin:12px 0 0}
+.ir-mapa a{display:inline-block;background:#0f5636;color:#fff;text-decoration:none;padding:9px 16px;border-radius:2px;font-weight:500}
+.ir-mapa a:hover{background:#0d1f15;color:#fff}
+@media (min-width:1000px){.ir-mapa{display:none}}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
